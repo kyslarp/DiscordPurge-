@@ -1,2 +1,2 @@
 # DiscordPurge
-DM &amp; Channel Cleanup Terminal 
+DM &amp; Channel Cleanup Terminal. 
